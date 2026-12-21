@@ -12,14 +12,16 @@ Infraestrutura cívica open-source (**MIT**) para o Brasil: **compilar legislaç
 |---|---|---|---|---|
 | **[`direitos-br`](https://github.com/vstiago/direitos-br)** | **Cidadão, Trabalho & Renda** — Trabalhadores CLT/domésticos, famílias CadÚnico, beneficiários INSS, consumidores, usuários SUS e contribuintes | [vstiago.github.io/direitos-br](https://vstiago.github.io/direitos-br/) | `uvx direitos-br serve` *(55+2 tools MCP, 7 domínios, 63 rotas REST)* | PyPI `0.25.0` · Tabelas TOML `2026-01`, `2026-10` e `2027-01` (prov.) |
 | **[`mei-br`](https://github.com/vstiago/mei-br)** | **Empreendedorismo & Tributos** — MEIs, profissionais autônomos e Microempresas (Simples Nacional) | [vstiago.github.io/mei-br](https://vstiago.github.io/mei-br/) | `uvx mei-br serve` *(26 tools MCP, 4 prompts, 4 resources, REST)* | PyPI `0.11.0` · TOML `2026-10`, `2027-01`/`2028-01` (LC 238/2026 prov.) + PNCP 6h |
-| **[`atlas-risco-br`](https://github.com/vstiago/atlas-risco-br)** | **Dados Públicos, Clima & Risco** — Cidadãos, Defesa Civil, pesquisadores e agentes de campo nos 5.573 municípios | [vstiago.github.io/atlas-risco-br](https://vstiago.github.io/atlas-risco-br/) | `uvx atlas-risco-br` / `uvx --from atlas-risco-br risco status` *(6 tools MCP)* | PyPI `0.2.1` · GeoParquet `data-v2026.12.06` (27 UFs) + alertas 3h |
 | **[`estudante-br`](https://github.com/vstiago/estudante-br)** | **Educação & Estudantes** — Vestibulandos (SISU/ProUni/seriados/olimpíadas), técnico (IF/ETEC), EJA, educação básica (181 mil escolas/IDEB, creche/PNATE), graduação (FIES/PNAES, CR/IRA, ABNT), pós (CAPES/Sucupira), redação, TRI/`.ics` e estágio/aprendiz | [vstiago.github.io/estudante-br](https://vstiago.github.io/estudante-br/) | `uvx estudante-br serve` *(36 tools MCP, 5 resources, 7 prompts, WebMCP, CLI)* | PyPI `0.12.0` · TOML `2026-12` / `2027-01` (prov.) + SISU, CNCT, Sucupira & Escolas/IDEB |
+| **[`saude-br`](https://github.com/vstiago/saude-br)** | **Saúde Pública, Medicamentos & Planos** — Acesso não médico ao SUS, preços CMED/ANVISA, Farmácia Popular (41 itens), RENAME/CEAF (LME/PCDT), planos ANS (Rol TUSS/DUT), vacinas PNI 2026 e direitos do paciente | [vstiago.github.io/saude-br](https://vstiago.github.io/saude-br/) | `uvx --from git+https://github.com/vstiago/saude-br saude-br mcp` *(13 tools MCP, 5 resources, 4 prompts, WebMCP, CLI)* | Tag `v0.3.0` · TOML `2026-10` / `2027-01` + ANVISA/CMED/CNES/PFPB/Rol ANS/PCDT/PNI |
+| **[`atlas-risco-br`](https://github.com/vstiago/atlas-risco-br)** | **Dados Públicos, Clima & Risco** — Cidadãos, Defesa Civil, pesquisadores e agentes de campo nos 5.573 municípios | [vstiago.github.io/atlas-risco-br](https://vstiago.github.io/atlas-risco-br/) | `uvx atlas-risco-br` / `uvx --from atlas-risco-br risco status` *(6 tools MCP)* | PyPI `0.2.1` · GeoParquet `data-v2026.12.06` (27 UFs) + alertas 3h |
 
 > **Destaques normativos — Virada 2026→2027 (provisórios onde pendentes de decreto/decisão):**
 > - **`direitos-br`:** salário mínimo provisório de **R$ 1.743,00**, **teto de renda do Abono Salarial 2027** (**R$ 2.874,00**; benefício máx. 1 SM provisório), notas anti-desinformação do Bolsa Família e calendário `.ics` 2027.
 > - **`mei-br`:** **Res. CGSN nº 140/2018** alterada pela **nº 196/2026** (6ª faixa do Simples e fim do Regime de Caixa, `art. 144-C`), **Res. Senado nº 61/2026** (CBS de referência `10,5%` → efetiva `10,4%` com redutor de `0,1 p.p.` da LC nº 214/2025, `art. 347` + IBS `0,1%`, com nota sobre a proposta de acordo MF/AGU/CG-IBS ao STF de `19/12/2026` para estender testes até `01/03/2027`, pendente de homologação — `01/01/2027` segue vigente) e troubleshooting/cancelamento **NFS-e NT 009**.
-> - **`atlas-risco-br`:** guia offline **Defesa Civil Alerta** (`Alerta Extremo` / `Alerta Severo` / SMS `40199`) e separação entre avisos pluviais e térmicos/não-pluviais (**Onda de Calor**).
 > - **`estudante-br`:** **SISU 2027** (Editais MEC/SESu nº 86/2026 de adesão IES e nº 98/2026 de seleção), **Pé-de-Meia** (Portaria MEC nº 169/2026 + calendário `.ics` 2027), checklist **ProUni** e 2ª via de boleto **FIES Caixa (SIFESWeb)**.
+> - **`saude-br`:** **Farmácia Popular** (Portaria GM/MS nº 12.091/2026, 41 itens gratuitos + farmácias credenciadas), **12 checklists LME/PCDT** (CEAF), **Rol ANS/TUSS/DUT**, teto ANS **5,11%**, **RN 563/566/623** + **ADI 7.265**, **Calendário PNI 2026** (`.ics`) e **Oncologia 30/60 dias** + **Lei do Acompanhante** (Lei nº 14.737/2023).
+> - **`atlas-risco-br`:** guia offline **Defesa Civil Alerta** (`Alerta Extremo` / `Alerta Severo` / SMS `40199`) e separação entre avisos pluviais e térmicos/não-pluviais (**Onda de Calor**).
 
 ---
 
@@ -36,7 +38,7 @@ Infraestrutura cívica open-source (**MIT**) para o Brasil: **compilar legislaç
 
 ## Como Conectar os Servidores MCP
 
-Os **quatro servidores cívicos publicados no PyPI** seguem o protocolo **Model Context Protocol (MCP)** em modo somente-leitura (`readOnlyHint=True`) via `stdio`, sem necessidade de chaves de API.
+Os **cinco servidores cívicos** seguem o protocolo **Model Context Protocol (MCP)** em modo somente-leitura (`readOnlyHint=True`) via `stdio`, sem necessidade de chaves de API (`saude-br` roda direto do Git via `uvx` até sua publicação no PyPI).
 
 ### Claude Desktop (`claude_desktop_config.json`)
 
@@ -51,13 +53,17 @@ Os **quatro servidores cívicos publicados no PyPI** seguem o protocolo **Model 
       "command": "uvx",
       "args": ["mei-br", "serve"]
     },
-    "atlas-risco-br": {
-      "command": "uvx",
-      "args": ["atlas-risco-br"]
-    },
     "estudante-br": {
       "command": "uvx",
       "args": ["estudante-br", "serve"]
+    },
+    "saude-br": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/vstiago/saude-br", "saude-br", "mcp"]
+    },
+    "atlas-risco-br": {
+      "command": "uvx",
+      "args": ["atlas-risco-br"]
     }
   }
 }
@@ -78,15 +84,20 @@ Os **quatro servidores cívicos publicados no PyPI** seguem o protocolo **Model 
       "command": "uvx",
       "args": ["mei-br", "serve"]
     },
-    "atlas-risco-br": {
-      "type": "stdio",
-      "command": "uvx",
-      "args": ["atlas-risco-br"]
-    },
     "estudante-br": {
       "type": "stdio",
       "command": "uvx",
       "args": ["estudante-br", "serve"]
+    },
+    "saude-br": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/vstiago/saude-br", "saude-br", "mcp"]
+    },
+    "atlas-risco-br": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["atlas-risco-br"]
     }
   }
 }
@@ -105,13 +116,17 @@ Os **quatro servidores cívicos publicados no PyPI** seguem o protocolo **Model 
       "command": "uvx",
       "args": ["mei-br", "serve"]
     },
-    "atlas-risco-br": {
-      "command": "uvx",
-      "args": ["atlas-risco-br"]
-    },
     "estudante-br": {
       "command": "uvx",
       "args": ["estudante-br", "serve"]
+    },
+    "saude-br": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/vstiago/saude-br", "saude-br", "mcp"]
+    },
+    "atlas-risco-br": {
+      "command": "uvx",
+      "args": ["atlas-risco-br"]
     }
   }
 }
@@ -123,8 +138,9 @@ Os **quatro servidores cívicos publicados no PyPI** seguem o protocolo **Model 
 # Registro rápido no Claude Code
 claude mcp add direitos-br -- uvx direitos-br serve
 claude mcp add mei-br -- uvx mei-br serve
-claude mcp add atlas-risco-br -- uvx atlas-risco-br
 claude mcp add estudante-br -- uvx estudante-br serve
+claude mcp add saude-br -- uvx --from git+https://github.com/vstiago/saude-br saude-br mcp
+claude mcp add atlas-risco-br -- uvx atlas-risco-br
 ```
 
 - **Reduzir janela de contexto no `direitos-br`:** filtre por domínio passando `"--domains", "social,trabalho"` em `"args"` (opções: `social`, `trabalho`, `consumidor`, `saude`, `financeiro`, `tributario`, `justica`; liste com `uvx --from direitos-br direitos-br-mcp --list-domains`).
@@ -136,6 +152,7 @@ claude mcp add estudante-br -- uvx estudante-br serve
 
 | Projeto / Repositório | Categoria | Descrição & Acesso |
 |---|---|---|
+| **[`ecobr-kit`](https://github.com/vstiago/ecobr-kit)** (`v0.2.3`) | **Infraestrutura Web / PWA** | Kit compartilhado do Ecossistema Aberto BR com design tokens, runtime PWA/Service Worker, aritmética `BigInt`, proteção Zero-PII, auditoria CSP/Zero-CDN e builder HTML5 (`vstiago.github.io`, `direitos-br`, `mei-br`, `estudante-br`, `saude-br`, `atlas-risco-br`). |
 | **[`vice`](https://github.com/vstiago/vice)** (`v0.5.0`) | **Ferramentas de Dev / MCP** | Compiler Explorer local-first para Vim, Neovim e VS Code (C/C++, CUDA PTX/SASS, MLIR, LLVM IR/MCA, RISC-V, WebAssembly, Python bytecode/AST, SQLite VDBE, Java, Rust, Zig, Go) em [vstiago.github.io/vice](https://vstiago.github.io/vice/). Stdlib-only Python 3.11+ com servidor MCP local (`vice mcp`, 7 tools). |
 | **[`cs-pokedex`](https://github.com/vstiago/cs-pokedex)** | **Arquivo Histórico / Web** | Preservação 100% estática no navegador da CaracaSoft PokéDex (Geração Advance, Delphi 2002–2009): 386 Pokémon, 355 golpes e 401 sprites em [vstiago.github.io/cs-pokedex](https://vstiago.github.io/cs-pokedex/). |
 | **[`ipea/geobr#456`](https://github.com/ipea/geobr/pull/456)** | **Contribuição Upstream** | Correção/aviso sobre municípios duplicados em regiões metropolitanas em `read_metro_area()` (fork [`vstiago/geobr`](https://github.com/vstiago/geobr)). |
@@ -155,12 +172,14 @@ claude mcp add estudante-br -- uvx estudante-br serve
 
 **Ecossistema Aberto BR** is a suite of **MIT-licensed, deterministic, offline-first, and Zero-PII Brazilian civic-tech tools** built around a shared design thesis: compile complex federal legislation and public geospatial datasets once into versioned schemas (TOML / GeoParquet 1.1), then run exact calculations (`Decimal` / `BigInt`) locally in the browser, CLI, or **Model Context Protocol (MCP)** servers.
 
-- **Published on PyPI & Official MCP Registry:**
+- **Civic Tech Platforms & MCP Servers:**
   - [`direitos-br`](https://github.com/vstiago/direitos-br) (`v0.25.0` · [Web App](https://vstiago.github.io/direitos-br/)) — 46 web calculators & 55+2 domain-scoped MCP tools covering Brazilian social benefits, CLT/domestic labor, INSS pensions, housing, consumer law, SUS health, banking/Pix MED, tax, and access to justice (`uvx direitos-br serve`).
   - [`mei-br`](https://github.com/vstiago/mei-br) (`v0.11.0` · [Web App](https://vstiago.github.io/mei-br/)) — 26 deterministic tools, client-side `.ofx`/`.csv`/XML cash ledger & validator, and public procurement PNCP radar for Brazilian MEIs & Microenterprises (`uvx mei-br serve`).
-  - [`atlas-risco-br`](https://github.com/vstiago/atlas-risco-br) (`v0.2.1` · [Web Map](https://vstiago.github.io/atlas-risco-br/)) — Local-first climate & disaster risk engine across all 5,573 Brazilian municipalities (`GeoParquet 1.1` / `DuckDB` / `PMTiles` / `DuckDB-Wasm` + CEMADEN/INMET alerts, `uvx atlas-risco-br`).
   - [`estudante-br`](https://github.com/vstiago/estudante-br) (`v0.12.0` · [Web App](https://vstiago.github.io/estudante-br/)) — 27 offline PWA modules, 36 MCP tools, 5 MCP resources, 7 prompts, and WebMCP (`navigator.modelContext`) covering SISU Multi-ENEM, Law 14.723/2023 quotas, FIES, ProUni, seriados, scientific Olympiads, PNAES/scholarships, undergrad (CR/IRA, ACC/extension, private IES, ABNT), grad school (CAPES/CNPq & Sucupira), technical courses (17,461 CNCT offers / IF / ETEC), ENEM essay & TRI `.ics` planner, SM-2 flashcards, EJA/ENCCEJA, attendance & Pé-de-Meia, basic education & 181,065 schools (IDEB), AEE, daycare/PNATE/PNAE, exam accessibility, school supplies, internships, apprenticeships, and CIE/DNE half-price (`uvx estudante-br serve`).
+  - [`saude-br`](https://github.com/vstiago/saude-br) (`v0.3.0` · [Web App](https://vstiago.github.io/saude-br/)) — 7 offline PWA areas, 13 read-only MCP tools, 5 MCP resources, 4 prompts, and WebMCP (strictly non-medical, Zero-PII) covering ANVISA/CMED price caps, CNES SUS units, Farmácia Popular (41 free items + accredited pharmacies), RENAME/CEAF (12 LME/PCDT checklists), ANS health-plan audit & Rol ANS/TUSS/DUT, PNI 2026 `.ics` calendar, and patient rights (Oncology 30/60d & companion laws) (`uvx --from git+https://github.com/vstiago/saude-br saude-br mcp`).
+  - [`atlas-risco-br`](https://github.com/vstiago/atlas-risco-br) (`v0.2.1` · [Web Map](https://vstiago.github.io/atlas-risco-br/)) — Local-first climate & disaster risk engine across all 5,573 Brazilian municipalities (`GeoParquet 1.1` / `DuckDB` / `PMTiles` / `DuckDB-Wasm` + CEMADEN/INMET alerts, `uvx atlas-risco-br`).
 - **Dev Tooling:**
+  - [`ecobr-kit`](https://github.com/vstiago/ecobr-kit) (`v0.2.3`) — Shared design system, offline web primitives, canonical ecosystem registry, CSP/Zero-CDN audit, and HTML5 subpage builder used across all portals.
   - [`vice`](https://github.com/vstiago/vice) (`v0.5.0` · [Homepage](https://vstiago.github.io/vice/)) — Local-first, stdlib-only Compiler Explorer for Vim, Neovim, and VS Code (C/C++, CUDA PTX/SASS, MLIR, LLVM IR/MCA, RISC-V, WebAssembly, Python, SQLite, Java, Rust, Zig, Go) with an MCP stdio server (`vice mcp`, 7 tools).
-- **2026→2027 Transition Highlights (provisional where pending decree/ruling):** aligned provisional minimum wage (`R$ 1,743.00`), 2027 Abono Salarial income ceiling (`R$ 2,874.00`; max benefit 1 SM) and 2027 `.ics` calendars; CGSN Res. 196/2026 (amending Res. 140/2018), Senate Res. 61/2026 (10.5% ref. / 10.4% effective CBS + 0.1% IBS, pending 19/12/2026 STF deferral proposal to 01/03/2027) and NFS-e NT 009 troubleshooting; SISU 2027 (Editais 86/2026 & 98/2026), Pé-de-Meia (Portaria MEC 169/2026) and FIES Caixa SIFESWeb guidance; plus offline Defesa Civil Alerta (`40199`) and pluvial vs. heatwave separation in `atlas-risco-br`.
+- **2026→2027 Transition Highlights (provisional where pending decree/ruling):** aligned provisional minimum wage (`R$ 1,743.00`), 2027 Abono Salarial income ceiling (`R$ 2,874.00`; max benefit 1 SM) and 2027 `.ics` calendars; CGSN Res. 196/2026 (amending Res. 140/2018), Senate Res. 61/2026 (10.5% ref. / 10.4% effective CBS + 0.1% IBS, pending 19/12/2026 STF deferral proposal to 01/03/2027) and NFS-e NT 009 troubleshooting; SISU 2027 (Editais 86/2026 & 98/2026), Pé-de-Meia (Portaria MEC 169/2026) and FIES Caixa SIFESWeb guidance; `saude-br` v0.3.0 (LME/PCDT checklists, Rol ANS/TUSS/DUT, Farmácia Popular 41 items); plus offline Defesa Civil Alerta (`40199`) and pluvial vs. heatwave separation in `atlas-risco-br`.
 - **Discovery & AI Indexing:** Citizen Portal at [vstiago.github.io](https://vstiago.github.io/) · Developer & MCP Hub at [vstiago.github.io/dev](https://vstiago.github.io/dev/) · Machine-readable index at [vstiago.github.io/llms.txt](https://vstiago.github.io/llms.txt).
