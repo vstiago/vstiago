@@ -14,6 +14,7 @@ Infraestrutura cívica open-source (**MIT**) para o Brasil: **compilar legislaç
 | **[`mei-br`](https://github.com/vstiago/mei-br)** | **Empreendedorismo & Tributos** — MEIs, profissionais autônomos e Microempresas (Simples Nacional) | [vstiago.github.io/mei-br](https://vstiago.github.io/mei-br/) | `uvx mei-br serve` *(26 tools MCP, 4 prompts, 4 resources, REST)* | PyPI `0.11.0` · TOML `2026-10`, `2027-01`/`2028-01` (LC 238/2026 prov.) + PNCP 6h |
 | **[`estudante-br`](https://github.com/vstiago/estudante-br)** | **Educação & Estudantes** — Vestibulandos (SISU/ProUni/seriados/olimpíadas), técnico (IF/ETEC), EJA, educação básica (181 mil escolas/IDEB, creche/PNATE), graduação (FIES/PNAES, CR/IRA, ABNT), pós (CAPES/Sucupira), redação, TRI/`.ics` e estágio/aprendiz | [vstiago.github.io/estudante-br](https://vstiago.github.io/estudante-br/) | `uvx estudante-br serve` *(36 tools MCP, 5 resources, 7 prompts, WebMCP, CLI)* | PyPI `0.12.0` · TOML `2026-12` / `2027-01` (prov.) + SISU, CNCT, Sucupira & Escolas/IDEB |
 | **[`saude-br`](https://github.com/vstiago/saude-br)** | **Saúde Pública, Medicamentos & Planos** — Acesso não médico ao SUS, preços CMED/ANVISA, Farmácia Popular (41 itens), receitas/controlados, TFD, OPM/SIGTAP, CONITEC/PCDT, importação PF, planos ANS (Rol TUSS/DUT e operadoras), vacinas PNI 2026 e direitos do paciente | [vstiago.github.io/saude-br](https://vstiago.github.io/saude-br/) | `uvx --from git+https://github.com/vstiago/saude-br saude-br mcp` *(30 tools MCP, 5 resources, 4 prompts, WebMCP, CLI)* | Tag `v0.9.0` · 32 módulos PWA (5 categorias) · TOML `2026-10` / `2027-01` + ANVISA/CMED/CNES/PFPB/Rol ANS/OPM/CONITEC/PNI |
+| **[`campo-br`](https://github.com/vstiago/campo-br)** | **Produtor Rural, Crédito & Campo** — Agricultura familiar, médio produtor, extensão rural e contabilidade do campo (ZARC 2026/27, FUNRURAL, Reforma 2027, Plano Safra, PROAGRO, Garantia-Safra e ITR/CAR) | [vstiago.github.io/campo-br](https://vstiago.github.io/campo-br/) | `uvx --from git+https://github.com/vstiago/campo-br campo-br serve` *(9 tools MCP, 4 prompts, 3 resources, WebMCP, CLI)* | Tag `v0.1.0` · 6 módulos PWA · TOML `2026-12` / `2027-01` (prov.) + 5.573 municípios / 27 shards ZARC |
 | **[`atlas-risco-br`](https://github.com/vstiago/atlas-risco-br)** | **Dados Públicos, Clima & Risco** — Cidadãos, Defesa Civil, pesquisadores e agentes de campo nos 5.573 municípios | [vstiago.github.io/atlas-risco-br](https://vstiago.github.io/atlas-risco-br/) | `uvx atlas-risco-br` / `uvx --from atlas-risco-br risco status` *(6 tools MCP)* | PyPI `0.2.1` · GeoParquet `data-v2026.12.06` (27 UFs) + alertas 3h |
 
 > **Destaques normativos — Virada 2026→2027 (provisórios onde pendentes de decreto/decisão):**
@@ -21,6 +22,7 @@ Infraestrutura cívica open-source (**MIT**) para o Brasil: **compilar legislaç
 > - **`mei-br`:** **Res. CGSN nº 140/2018** alterada pela **nº 196/2026** (6ª faixa do Simples e fim do Regime de Caixa, `art. 144-C`), **Res. Senado nº 61/2026** (CBS de referência `10,5%` → efetiva `10,4%` com redutor de `0,1 p.p.` da LC nº 214/2025, `art. 347` + IBS `0,1%`, com nota sobre a proposta de acordo MF/AGU/CG-IBS ao STF de `19/12/2026` para estender testes até `01/03/2027`, pendente de homologação — `01/01/2027` segue vigente) e troubleshooting/cancelamento **NFS-e NT 009**.
 > - **`estudante-br`:** **SISU 2027** (Editais MEC/SESu nº 86/2026 de adesão IES e nº 98/2026 de seleção), **Pé-de-Meia** (Portaria MEC nº 169/2026 + calendário `.ics` 2027), checklist **ProUni** e 2ª via de boleto **FIES Caixa (SIFESWeb)**.
 > - **`saude-br`:** **32 módulos PWA offline e 30 tools MCP (`v0.9.0`)** — **Farmácia Popular** (Portaria GM/MS nº 12.091/2026, 41 itens gratuitos + farmácias credenciadas), **validador de receitas/controlados** (GLP-1, C3/C5, ICP-Brasil), **TFD** (Lei nº 15.390/2026), **OPM/SIGTAP**, **CONITEC/PCDTs** e **12 checklists LME**, **importação PF**, **auditoria ANS** (teto **5,11%**, **RN 563/566/623/593/561**, **Rol TUSS/DUT**, **ADI 7.265**, **operadoras CADOP/IDSS/IGR/NIP**), **Calendário PNI 2026** (`.ics`), **gestante/neonatal**, **RAPS/CAPS**, **doação de sangue/REDOME** (Portaria GM/MS nº 11.685/2026), **filas de regulação**, **prontuário LGPD/20 anos** e **Oncologia 30/60 dias** + **Lei do Acompanhante** (Lei nº 14.737/2023).
+> - **`campo-br`:** **FUNRURAL 2027 ano híbrido** (`LC 224/2025` + `LC 239/2026` prov., prazo irretratável **19/02/2027**, SENAR mantido na folha para PF e PJ), **Reforma Tributária Rural** (`LC 214/2025` arts. 164–168, corte **R$ 3,6M**, adiamento STF prov. **01/03/2027**), **Plano Safra 2026/27** (`Res. CMN 5.314/5.315/5.324/2026`), **Garantia-Safra 2026/27** (gatilho **40%**, `R$ 24 → R$ 1.200`), **ZARC 2026/27** (3,6M linhas em 27 shards `.json.gz`) e **ITR/CAR/Módulos Fiscais**.
 > - **`atlas-risco-br`:** guia offline **Defesa Civil Alerta** (`Alerta Extremo` / `Alerta Severo` / SMS `40199`) e separação entre avisos pluviais e térmicos/não-pluviais (**Onda de Calor**).
 
 ---
@@ -38,7 +40,7 @@ Infraestrutura cívica open-source (**MIT**) para o Brasil: **compilar legislaç
 
 ## Como Conectar os Servidores MCP
 
-Os **cinco servidores cívicos** seguem o protocolo **Model Context Protocol (MCP)** em modo somente-leitura (`readOnlyHint=True`) via `stdio`, sem necessidade de chaves de API (`saude-br` roda direto do Git via `uvx` até sua publicação no PyPI).
+Os **seis servidores cívicos** seguem o protocolo **Model Context Protocol (MCP)** em modo somente-leitura (`readOnlyHint=True`) via `stdio`, sem necessidade de chaves de API (`saude-br` e `campo-br` rodam direto do Git via `uvx` até sua publicação no PyPI).
 
 ### Claude Desktop (`claude_desktop_config.json`)
 
@@ -60,6 +62,10 @@ Os **cinco servidores cívicos** seguem o protocolo **Model Context Protocol (MC
     "saude-br": {
       "command": "uvx",
       "args": ["--from", "git+https://github.com/vstiago/saude-br", "saude-br", "mcp"]
+    },
+    "campo-br": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/vstiago/campo-br", "campo-br", "serve"]
     },
     "atlas-risco-br": {
       "command": "uvx",
@@ -94,6 +100,11 @@ Os **cinco servidores cívicos** seguem o protocolo **Model Context Protocol (MC
       "command": "uvx",
       "args": ["--from", "git+https://github.com/vstiago/saude-br", "saude-br", "mcp"]
     },
+    "campo-br": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/vstiago/campo-br", "campo-br", "serve"]
+    },
     "atlas-risco-br": {
       "type": "stdio",
       "command": "uvx",
@@ -123,6 +134,10 @@ Os **cinco servidores cívicos** seguem o protocolo **Model Context Protocol (MC
     "saude-br": {
       "command": "uvx",
       "args": ["--from", "git+https://github.com/vstiago/saude-br", "saude-br", "mcp"]
+    },
+    "campo-br": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/vstiago/campo-br", "campo-br", "serve"]
     },
     "atlas-risco-br": {
       "command": "uvx",
